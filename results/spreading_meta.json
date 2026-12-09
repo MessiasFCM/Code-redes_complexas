@@ -1,0 +1,18 @@
+{
+  "p_c": 0.0012013077393083977,
+  "mean_degree": 529.6866130212144,
+  "second_moment_degree": 441454.68500365765,
+  "n_valid_communities": 4,
+  "runs_per_group": 400,
+  "seed_set_size": 20,
+  "match_pool": 30,
+  "max_steps": 40,
+  "extinction_frac": 0.01,
+  "walk_length": 10,
+  "walks_per_node": 20,
+  "p_multipliers": [
+    1.0,
+    2.0,
+    4.0
+  ]
+}

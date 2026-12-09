@@ -1,0 +1,39 @@
+{
+  "n_movies": 6835,
+  "min_likes": 100,
+  "tau": 4.0,
+  "items_without_year_excluded": 12,
+  "users_with_like": 162338,
+  "likes_in_projection": 12088995,
+  "max_likes_one_user_in_projection": 2709,
+  "coverage_ratings": 0.9469644815349701,
+  "movies_rated_excluded": 52212,
+  "backbone_bicm": {
+    "iterations": 42,
+    "user_classes": 1012,
+    "movie_classes": 2606,
+    "max_abs_err_user_degree": 1.3789849617751315e-07,
+    "max_abs_err_movie_degree": 4.882313078269362e-07,
+    "p_threshold": 4.2817026361800875e-10,
+    "method": "bonferroni",
+    "n_pairs_tested": 7231270,
+    "n_tests": 23355195,
+    "n_edges": 1810204,
+    "median_ratio_obs_exp": 3.5159728761334463,
+    "naive_sameE_min_co_likes": 129
+  },
+  "backbone_hypergeom": {
+    "n_pairs_tested": 11063139,
+    "n_edges": 7274125,
+    "p_threshold": 4.2817026361800875e-10,
+    "median_lift": 7.419978517722879
+  },
+  "hypergeom_bound_validation": {
+    "n_pairs_sampled": 2000,
+    "n_pairs_compared": 1962,
+    "always_conservative": true,
+    "median_gap_logp": 0.0008528646365633108,
+    "max_gap_logp": 0.809283502199226,
+    "p90_gap_logp": 0.025382952073194895
+  }
+}

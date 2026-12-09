@@ -1,0 +1,107 @@
+{
+  "python": "3.13.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.2.1",
+    "pandas": "2.2.3",
+    "pyarrow": "19.0.1",
+    "scipy": "1.15.2",
+    "igraph": "1.0.0",
+    "leidenalg": "0.12.0",
+    "matplotlib": "3.10.0",
+    "adjustText": "1.4.0",
+    "certifi": "2025.1.31"
+  },
+  "parameters": {
+    "ALPHA": 0.01,
+    "BRIDGE_MIN_DEGREE": 100,
+    "COMMUNITY_ANCHORS": {
+      "858": "clássicos e cinema de autor",
+      "260": "comercial dos anos 80 e 90",
+      "4993": "blockbusters recentes",
+      "296": "independente e de prestígio"
+    },
+    "CONSENSUS_MAX_ITER": 10,
+    "CONSENSUS_RUNS": 20,
+    "CONSENSUS_THRESHOLD": 0.5,
+    "DEGREE_BINS": 50,
+    "ERA_SPLIT": 2000,
+    "KNN_LAYOUT": 10,
+    "K_GRID": [
+      10,
+      25,
+      50,
+      100,
+      250,
+      500,
+      1000,
+      2500
+    ],
+    "K_MIN_BACKBONE": 10,
+    "LEIDEN_RUNS": 20,
+    "LOUVAIN_RUNS": 50,
+    "MIN_COMM": 20,
+    "MIN_LIKES": 100,
+    "N_PROCS": 10,
+    "ROBUST_FDR": 0.01,
+    "ROBUST_MIN_LIKES": [
+      50,
+      200
+    ],
+    "ROBUST_RUNS": 30,
+    "ROBUST_TAUS": [
+      3.5,
+      4.5
+    ],
+    "ROBUST_WINDOW": [
+      2014,
+      2019
+    ],
+    "SEED": 42,
+    "SPREAD_MATCH_POOL": 30,
+    "SPREAD_MAX_STEPS": 40,
+    "SPREAD_P_MULT": [
+      1.0,
+      2.0,
+      4.0
+    ],
+    "SPREAD_RUNS": 400,
+    "SPREAD_TOP": 20,
+    "SUBCOMMUNITY_ANCHORS": {
+      "608": "independentes dos anos 90",
+      "858": "cinema de autor e Nova Hollywood",
+      "912": "clássicos de Hollywood",
+      "356": "sucessos dos anos 90",
+      "1270": "comédia e aventura dos anos 80",
+      "1721": "romance e comédia romântica",
+      "1214": "ficção científica e terror",
+      "1580": "ação de grande orçamento",
+      "364": "animação e família",
+      "58559": "blockbusters dos anos 2010",
+      "4993": "franquias de ação e fantasia",
+      "4886": "família e comédia romântica",
+      "71535": "terror recente",
+      "296": "cult dos anos 90 e indie",
+      "81845": "prestígio e Oscar",
+      "5618": "anime e cult internacional"
+    },
+    "SUB_RUNS": 30,
+    "TAU_GRID": [
+      3.5,
+      4.0,
+      4.5
+    ],
+    "TAU_MAIN": 4.0,
+    "WALKS_PER_NODE": 20,
+    "WALK_LENGTH": 10
+  },
+  "step_seconds": {
+    "s01_preprocess": 24.4,
+    "s02_projection": 383.1,
+    "s03_analysis": 841.0,
+    "s04_spreading": 284.5,
+    "s05_robustness": 970.0,
+    "make_figures": 21.4
+  },
+  "finished_at": "2026-12-08 16:31:38"
+}
